@@ -1,110 +1,110 @@
 <div align="center">
 
-# FLÁVIO ALVES
+# FLAVIO ALVES
 
-### ENGENHEIRO DE DADOS
+### DATA ENGINEER
 
-**Pipelines de dados · Modelagem · Engenharia analítica · Inteligência de dados**
+**Data Pipelines · Data Modeling · Analytics Engineering · Data Intelligence**
 
-Brasil · Disponível para oportunidades remotas
+Brazil · Open to Remote Opportunities
 
 </div>
 
 ---
 
-## PERFIL PROFISSIONAL
+## PROFESSIONAL PROFILE
 
-Engenheiro de Dados com mais de quatro anos de experiência prática em programação e dados, construída em um ambiente de tecnologia e inteligência do **Exército Brasileiro**.
+Data Engineer with over four years of practical experience in programming and data-related activities, developed in a technology and intelligence environment within the **Brazilian Army**.
 
-Atuei no **14º Batalhão de Infantaria Motorizado (14º BIMtz)** entre 2021 e fevereiro de 2026. No final de 2021, após aprovação em uma prova de seleção do **Comando Militar do Nordeste (CMNE)**, passei a integrar a equipe de dados do comando.
+I served at the **14th Motorized Infantry Battalion (14º BIMtz)** from 2021 to February 2026. At the end of 2021, after passing a selection examination organized by the **Northeast Military Command (CMNE)**, I joined the command's data team.
 
-Minha atuação foi concentrada na construção e no monitoramento de pipelines de dados, modelagem e estruturação de informações e suporte técnico à equipe de análise de inteligência do CMNE. Essa experiência me proporcionou contato direto com processos de dados que exigem organização, confiabilidade e disponibilidade das informações para análise.
+My work focused on building and monitoring data pipelines, modeling and structuring information, and providing technical support to the CMNE intelligence analysis team. This experience gave me direct exposure to data processes that require organization, reliability, and information availability for analytical use.
 
-Atualmente, direciono minha evolução profissional à Engenharia de Dados, desenvolvendo projetos práticos com Python, SQL, PostgreSQL, pipelines, orquestração e qualidade de dados.
-
----
-
-## EXPERIÊNCIA PROFISSIONAL
-
-### Exército Brasileiro — 14º Batalhão de Infantaria Motorizado (14º BIMtz)
-**Tecnologia da Informação | Engenharia de Dados — atuação na equipe de dados do CMNE**
-
-*2021 – fevereiro de 2026*
-
-**Ingresso na área de dados:** final de 2021, após realização e aprovação em prova de seleção do Comando Militar do Nordeste (CMNE).
-
-**Atividades desenvolvidas:**
-
-- Construção e manutenção de pipelines de dados.
-- Monitoramento de pipelines e acompanhamento dos fluxos de processamento.
-- Modelagem, organização e estruturação de dados.
-- Preparação e disponibilização de informações para análise.
-- Suporte técnico à equipe de análise de inteligência do CMNE.
-- Apoio à identificação e resolução de problemas nos processos de dados.
-- Colaboração com as equipes de tecnologia e análise para manter os fluxos de informação organizados e utilizáveis.
-
-**Período total:** mais de quatro anos de experiência com programação e dados no contexto do Exército Brasileiro.
+I am currently further developing my career in Data Engineering through hands-on projects involving Python, SQL, PostgreSQL, data pipelines, orchestration, and data quality.
 
 ---
 
-## COMPETÊNCIAS TÉCNICAS
+## PROFESSIONAL EXPERIENCE
 
-| Área | Tecnologias e práticas |
+### Brazilian Army — 14th Motorized Infantry Battalion (14º BIMtz)
+**Information Technology | Data Engineering — CMNE Data Team**
+
+*2021 – February 2026*
+
+**Transition to the data team:** Late 2021, after successfully passing a selection examination organized by the Northeast Military Command (CMNE).
+
+**Responsibilities and activities:**
+
+- Building and maintaining data pipelines.
+- Monitoring pipelines and tracking data processing workflows.
+- Data modeling, organization, and structuring.
+- Preparing and making information available for analysis.
+- Providing technical support to the CMNE intelligence analysis team.
+- Supporting the identification and resolution of data process issues.
+- Collaborating with technology and analysis teams to keep information workflows organized and usable.
+
+**Total experience:** More than four years of practical experience in programming and data-related activities within the Brazilian Army.
+
+---
+
+## TECHNICAL SKILLS
+
+| Area | Technologies and Practices |
 |---|---|
-| Programação | Python, SQL |
-| Engenharia de Dados | Pipelines, ETL/ELT, processamento e transformação de dados |
-| Modelagem e armazenamento | Modelagem de dados, PostgreSQL, Parquet |
-| Orquestração | Apache Airflow |
-| Qualidade de dados | Validação, reconciliação, testes automatizados |
-| Arquitetura | Bronze, Silver e Gold; Data Vault |
-| Infraestrutura e desenvolvimento | Docker, Linux, Git, GitHub |
-| APIs | FastAPI, integração de fontes de dados |
+| Programming | Python, SQL |
+| Data Engineering | Data Pipelines, ETL/ELT, Data Processing and Transformation |
+| Data Modeling & Storage | Data Modeling, PostgreSQL, Parquet |
+| Orchestration | Apache Airflow |
+| Data Quality | Validation, Reconciliation, Automated Testing |
+| Architecture | Bronze, Silver, and Gold; Data Vault |
+| Infrastructure & Development | Docker, Linux, Git, GitHub |
+| APIs | FastAPI, Data Source Integration |
 
 ---
 
-## PROJETOS EM DESTAQUE
+## FEATURED PROJECTS
 
 ### 01 · FORTRESS DATA
-**Engenharia de Dados e inteligência de informações públicas de logística e aquisições.**
+**Data Engineering and intelligence platform for public logistics and procurement information.**
 
-Plataforma que demonstra ingestão, transformação, validação, versionamento e análise de dados, com arquitetura em camadas e integração com banco de dados.
+A platform demonstrating data ingestion, transformation, validation, versioning, and analysis through a layered architecture and database integration.
 
-**Principais componentes**
-- Pipelines Python com camadas Bronze, Silver e Gold.
-- Orquestração com Apache Airflow.
-- Persistência e reconciliação com PostgreSQL.
-- Versionamento de fontes e integridade com SHA-256.
-- Testes automatizados e verificações de qualidade.
-- Componentes iniciais de agentes e ferramentas de IA.
+**Key components**
+- Python data pipelines with Bronze, Silver, and Gold layers.
+- Workflow orchestration with Apache Airflow.
+- Data persistence and reconciliation with PostgreSQL.
+- Source versioning and SHA-256 integrity checks.
+- Automated testing and data quality checks.
+- Initial AI agent and tool components.
 
-[ Acessar repositório FORTRESS DATA ](https://github.com/flaviodev51-00/fortress-data)
+[View FORTRESS DATA repository](https://github.com/flaviodev51-00/fortress-data)
 
 ### 02 · PE PUBLIC INTELLIGENCE
-**Plataforma de dados públicos fiscais e de saúde de Pernambuco.**
+**Public finance and public health data platform for Pernambuco, Brazil.**
 
-Projeto de Engenharia de Dados voltado à integração, validação, processamento e disponibilização de dados públicos municipais.
+A Data Engineering project focused on integrating, validating, processing, and making municipal public data available for analysis.
 
-**Principais componentes**
-- Ingestão de dados de fontes públicas, incluindo SICONFI e CONDEPE/FIDEM.
-- Processamento e armazenamento analítico em Parquet.
-- Modelagem com conceitos de Data Vault.
-- PostgreSQL para persistência de dados.
-- API analítica desenvolvida com FastAPI.
-- Validação, rastreabilidade e auditoria dos dados.
+**Key components**
+- Public data ingestion, including SICONFI and CONDEPE/FIDEM sources.
+- Data processing and analytical storage using Parquet.
+- Data modeling based on Data Vault concepts.
+- PostgreSQL for data persistence.
+- Analytical REST API developed with FastAPI.
+- Data validation, lineage, and processing audits.
 
-[ Acessar repositório PE Public Intelligence ](https://github.com/flaviodev51-00/pe-public-intelligence)
+[View PE PUBLIC INTELLIGENCE repository](https://github.com/flaviodev51-00/pe-public-intelligence)
 
 ---
 
-## FOCO PROFISSIONAL
+## PROFESSIONAL FOCUS
 
-Engenharia de Dados · Desenvolvimento de pipelines · Modelagem de dados · Plataformas analíticas · Qualidade e governança de dados.
+Data Engineering · Data Pipeline Development · Data Modeling · Analytical Data Platforms · Data Quality and Governance.
 
 ---
 
 <div align="center">
 
-**FLÁVIO ALVES**  
-ENGENHARIA DE DADOS
+**FLAVIO ALVES**  
+DATA ENGINEERING
 
 </div>

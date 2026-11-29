@@ -2,117 +2,109 @@
 
 # FLÁVIO ALVES
 
-### ENGENHARIA DE DADOS · INTELIGÊNCIA ARTIFICIAL · AUTOMAÇÃO
+### ENGENHEIRO DE DADOS
 
-**Construindo soluções orientadas por dados, tecnologia e inteligência.**
+**Pipelines de dados · Modelagem · Engenharia analítica · Inteligência de dados**
 
-Brasil · Aberto a oportunidades remotas
+Brasil · Disponível para oportunidades remotas
 
 </div>
 
 ---
 
-## SOBRE MIM
+## PERFIL PROFISSIONAL
 
-Profissional de tecnologia com mais de quatro anos de experiência prática em programação, engenharia de dados e suporte a operações de inteligência, desenvolvida no contexto do **Exército Brasileiro**.
+Engenheiro de Dados com mais de quatro anos de experiência prática em programação e dados, construída em um ambiente de tecnologia e inteligência do **Exército Brasileiro**.
 
-Minha trajetória começou em 2021, no **14º Batalhão de Infantaria Motorizado (14º BIMtz)**. No final daquele ano, após realizar uma prova de seleção do **Comando Militar do Nordeste (CMNE)**, ingressei na equipe de dados, onde atuei na construção e no monitoramento de pipelines, modelagem de dados e suporte técnico à equipe de análise de inteligência.
+Atuei no **14º Batalhão de Infantaria Motorizado (14º BIMtz)** entre 2021 e fevereiro de 2026. No final de 2021, após aprovação em uma prova de seleção do **Comando Militar do Nordeste (CMNE)**, passei a integrar a equipe de dados do comando.
 
-Ao longo dessa experiência, trabalhei com organização, processamento e disponibilização de dados para apoiar atividades analíticas. Hoje, continuo aprofundando meus conhecimentos em Engenharia de Dados e Inteligência Artificial, desenvolvendo projetos próprios e soluções práticas.
+Minha atuação foi concentrada na construção e no monitoramento de pipelines de dados, modelagem e estruturação de informações e suporte técnico à equipe de análise de inteligência do CMNE. Essa experiência me proporcionou contato direto com processos de dados que exigem organização, confiabilidade e disponibilidade das informações para análise.
+
+Atualmente, direciono minha evolução profissional à Engenharia de Dados, desenvolvendo projetos práticos com Python, SQL, PostgreSQL, pipelines, orquestração e qualidade de dados.
 
 ---
 
-## TRAJETÓRIA PROFISSIONAL
+## EXPERIÊNCIA PROFISSIONAL
 
-### Exército Brasileiro
-**14º Batalhão de Infantaria Motorizado (14º BIMtz)**
+### Exército Brasileiro — 14º Batalhão de Infantaria Motorizado (14º BIMtz)
+**Tecnologia da Informação | Engenharia de Dados — atuação na equipe de dados do CMNE**
+
 *2021 – fevereiro de 2026*
 
-#### Atuação em Tecnologia e Dados — Comando Militar do Nordeste (CMNE)
-*Final de 2021 – fevereiro de 2026*
+**Ingresso na área de dados:** final de 2021, após realização e aprovação em prova de seleção do Comando Militar do Nordeste (CMNE).
 
-Após um processo seletivo interno, realizado por meio de prova do Comando Militar do Nordeste, passei a integrar a equipe de dados do CMNE.
-
-Principais atividades:
+**Atividades desenvolvidas:**
 
 - Construção e manutenção de pipelines de dados.
-- Monitoramento da execução e do fluxo dos pipelines.
+- Monitoramento de pipelines e acompanhamento dos fluxos de processamento.
 - Modelagem, organização e estruturação de dados.
-- Preparação e disponibilização de dados para consumo analítico.
+- Preparação e disponibilização de informações para análise.
 - Suporte técnico à equipe de análise de inteligência do CMNE.
-- Apoio à resolução de problemas relacionados aos processos de dados.
-- Colaboração com profissionais de análise e tecnologia em atividades orientadas por dados.
+- Apoio à identificação e resolução de problemas nos processos de dados.
+- Colaboração com as equipes de tecnologia e análise para manter os fluxos de informação organizados e utilizáveis.
 
-**Experiência acumulada:** mais de quatro anos de atuação prática com programação e dados no ambiente do Exército Brasileiro.
+**Período total:** mais de quatro anos de experiência com programação e dados no contexto do Exército Brasileiro.
 
 ---
 
 ## COMPETÊNCIAS TÉCNICAS
 
-**Programação e desenvolvimento**
-
-- Python
-- SQL
-- APIs e integração de sistemas
-- Desenvolvimento de aplicações e serviços
-
-**Engenharia de Dados**
-
-- Construção e monitoramento de pipelines
-- Processos ETL e ELT
-- Modelagem de dados
-- PostgreSQL
-- Apache Airflow
-- dbt
-- Arquitetura Bronze, Silver e Gold
-
-**Infraestrutura e ferramentas**
-
-- Docker
-- Linux e WSL
-- Git e GitHub
-- FastAPI
-
-**Inteligência Artificial**
-
-- Aplicações com LLMs
-- Agentes de IA e ferramentas
-- Automação inteligente
-- Integração entre dados e aplicações de IA
+| Área | Tecnologias e práticas |
+|---|---|
+| Programação | Python, SQL |
+| Engenharia de Dados | Pipelines, ETL/ELT, processamento e transformação de dados |
+| Modelagem e armazenamento | Modelagem de dados, PostgreSQL, Parquet |
+| Orquestração | Apache Airflow |
+| Qualidade de dados | Validação, reconciliação, testes automatizados |
+| Arquitetura | Bronze, Silver e Gold; Data Vault |
+| Infraestrutura e desenvolvimento | Docker, Linux, Git, GitHub |
+| APIs | FastAPI, integração de fontes de dados |
 
 ---
 
 ## PROJETOS EM DESTAQUE
 
-### FORTRESS DATA
-Plataforma de engenharia de dados e inteligência sobre dados públicos de logística e aquisições.
+### 01 · FORTRESS DATA
+**Engenharia de Dados e inteligência de informações públicas de logística e aquisições.**
 
-- Arquitetura em camadas Bronze, Silver e Gold.
-- Pipelines com Python e Apache Airflow.
-- Persistência e análise com PostgreSQL.
-- Versionamento de fontes e verificações de qualidade.
-- Componentes de agentes e ferramentas de IA.
+Plataforma que demonstra ingestão, transformação, validação, versionamento e análise de dados, com arquitetura em camadas e integração com banco de dados.
 
-**Repositório:** [FORTRESS DATA](https://github.com/flaviodev51-00/fortress-data)
+**Principais componentes**
+- Pipelines Python com camadas Bronze, Silver e Gold.
+- Orquestração com Apache Airflow.
+- Persistência e reconciliação com PostgreSQL.
+- Versionamento de fontes e integridade com SHA-256.
+- Testes automatizados e verificações de qualidade.
+- Componentes iniciais de agentes e ferramentas de IA.
+
+[ Acessar repositório FORTRESS DATA ](https://github.com/flaviodev51-00/fortress-data)
+
+### 02 · PE PUBLIC INTELLIGENCE
+**Plataforma de dados públicos fiscais e de saúde de Pernambuco.**
+
+Projeto de Engenharia de Dados voltado à integração, validação, processamento e disponibilização de dados públicos municipais.
+
+**Principais componentes**
+- Ingestão de dados de fontes públicas, incluindo SICONFI e CONDEPE/FIDEM.
+- Processamento e armazenamento analítico em Parquet.
+- Modelagem com conceitos de Data Vault.
+- PostgreSQL para persistência de dados.
+- API analítica desenvolvida com FastAPI.
+- Validação, rastreabilidade e auditoria dos dados.
+
+[ Acessar repositório PE Public Intelligence ](https://github.com/flaviodev51-00/pe-public-intelligence)
 
 ---
 
-## FORMAÇÃO
+## FOCO PROFISSIONAL
 
-**Sistemas de Informação** — UNOPAR  
-Em andamento
-
----
-
-## OBJETIVO PROFISSIONAL
-
-Atuar no desenvolvimento de soluções de Engenharia de Dados e Inteligência Artificial, contribuindo com construção de plataformas de dados, automação de processos e aplicações inteligentes.
+Engenharia de Dados · Desenvolvimento de pipelines · Modelagem de dados · Plataformas analíticas · Qualidade e governança de dados.
 
 ---
 
 <div align="center">
 
 **FLÁVIO ALVES**  
-Engenharia de Dados · Inteligência Artificial · Automação
+ENGENHARIA DE DADOS
 
 </div>

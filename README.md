@@ -1,109 +1,118 @@
 <div align="center">
 
-<img src="assets/profile-banner.png" width="100%" alt="Flavio Alves — AI Engineer">
+# FLÁVIO ALVES
 
-</div>
+### ENGENHARIA DE DADOS · INTELIGÊNCIA ARTIFICIAL · AUTOMAÇÃO
 
-<div align="center">
+**Construindo soluções orientadas por dados, tecnologia e inteligência.**
 
-# FLAVIO ALVES
-
-### AI ENGINEER
-**Applied AI · LLM Engineering · Data Engineering**
-
-Building intelligent systems that solve real-world problems.
-
-Brazil · Open to Worldwide Remote Opportunities
+Brasil · Aberto a oportunidades remotas
 
 </div>
 
 ---
 
-## PROFILE
+## SOBRE MIM
 
-AI Engineer focused on building practical AI solutions, data-driven systems and intelligent automation.
+Profissional de tecnologia com mais de quatro anos de experiência prática em programação, engenharia de dados e suporte a operações de inteligência, desenvolvida no contexto do **Exército Brasileiro**.
 
-My experience combines Data Engineering, Artificial Intelligence and technology consulting, with a focus on transforming complex requirements into reliable technical solutions.
+Minha trajetória começou em 2021, no **14º Batalhão de Infantaria Motorizado (14º BIMtz)**. No final daquele ano, após realizar uma prova de seleção do **Comando Militar do Nordeste (CMNE)**, ingressei na equipe de dados, onde atuei na construção e no monitoramento de pipelines, modelagem de dados e suporte técnico à equipe de análise de inteligência.
 
-## PROFESSIONAL EXPERIENCE
-
-### Independent Technology Consultant
-*Fernando de Noronha, Brazil · January 2026 – Present*
-
-- Developing tailored technology solutions for businesses and professionals.
-- Building digital workflows and automation solutions.
-- Collaborating on technical consulting and software development.
-
-### 14º BIMtz · Northeast Military Command (CMNE)
-*Artificial Intelligence · 2024 – January 2026*
-
-- Contributed to AI-powered solutions for military units in Pernambuco.
-- Developed technology solutions supporting information analysis.
-- Supported strategic decision-making through applied technology.
-
-*Data Engineering & Intelligence · 2021 – 2024*
-
-- Built and monitored data pipelines.
-- Organized, processed and structured datasets.
-- Supported data analysis and intelligence activities.
+Ao longo dessa experiência, trabalhei com organização, processamento e disponibilização de dados para apoiar atividades analíticas. Hoje, continuo aprofundando meus conhecimentos em Engenharia de Dados e Inteligência Artificial, desenvolvendo projetos próprios e soluções práticas.
 
 ---
 
-## TECHNOLOGY STACK
+## TRAJETÓRIA PROFISSIONAL
+
+### Exército Brasileiro
+**14º Batalhão de Infantaria Motorizado (14º BIMtz)**
+*2021 – fevereiro de 2026*
+
+#### Atuação em Tecnologia e Dados — Comando Militar do Nordeste (CMNE)
+*Final de 2021 – fevereiro de 2026*
+
+Após um processo seletivo interno, realizado por meio de prova do Comando Militar do Nordeste, passei a integrar a equipe de dados do CMNE.
+
+Principais atividades:
+
+- Construção e manutenção de pipelines de dados.
+- Monitoramento da execução e do fluxo dos pipelines.
+- Modelagem, organização e estruturação de dados.
+- Preparação e disponibilização de dados para consumo analítico.
+- Suporte técnico à equipe de análise de inteligência do CMNE.
+- Apoio à resolução de problemas relacionados aos processos de dados.
+- Colaboração com profissionais de análise e tecnologia em atividades orientadas por dados.
+
+**Experiência acumulada:** mais de quatro anos de atuação prática com programação e dados no ambiente do Exército Brasileiro.
+
+---
+
+## COMPETÊNCIAS TÉCNICAS
+
+**Programação e desenvolvimento**
+
+- Python
+- SQL
+- APIs e integração de sistemas
+- Desenvolvimento de aplicações e serviços
+
+**Engenharia de Dados**
+
+- Construção e monitoramento de pipelines
+- Processos ETL e ELT
+- Modelagem de dados
+- PostgreSQL
+- Apache Airflow
+- dbt
+- Arquitetura Bronze, Silver e Gold
+
+**Infraestrutura e ferramentas**
+
+- Docker
+- Linux e WSL
+- Git e GitHub
+- FastAPI
+
+**Inteligência Artificial**
+
+- Aplicações com LLMs
+- Agentes de IA e ferramentas
+- Automação inteligente
+- Integração entre dados e aplicações de IA
+
+---
+
+## PROJETOS EM DESTAQUE
+
+### FORTRESS DATA
+Plataforma de engenharia de dados e inteligência sobre dados públicos de logística e aquisições.
+
+- Arquitetura em camadas Bronze, Silver e Gold.
+- Pipelines com Python e Apache Airflow.
+- Persistência e análise com PostgreSQL.
+- Versionamento de fontes e verificações de qualidade.
+- Componentes de agentes e ferramentas de IA.
+
+**Repositório:** [FORTRESS DATA](https://github.com/flaviodev51-00/fortress-data)
+
+---
+
+## FORMAÇÃO
+
+**Sistemas de Informação** — UNOPAR  
+Em andamento
+
+---
+
+## OBJETIVO PROFISSIONAL
+
+Atuar no desenvolvimento de soluções de Engenharia de Dados e Inteligência Artificial, contribuindo com construção de plataformas de dados, automação de processos e aplicações inteligentes.
+
+---
 
 <div align="center">
 
-**AI & LLM Engineering**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![OpenAI](https://img.shields.io/badge/LLMs-412991?style=flat-square&logo=openai&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-
-**Data Engineering & Infrastructure**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Apache Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
-![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-
-</div>
-
----
-
-## AREAS OF FOCUS
-
-- Applied Artificial Intelligence
-- Large Language Model (LLM) Applications
-- Retrieval-Augmented Generation (RAG)
-- AI Agents & Intelligent Automation
-- Data Pipelines & ETL/ELT
-- Backend Development & API Integration
-- AI-powered Decision Support Systems
-
----
-
-## SELECTED ENGINEERING WORK
-
-| Project | Technical Focus | Status |
-|---|---|---|
-| Applied AI Platform | AI Applications & Agents | In Development |
-| Enterprise RAG System | LLMs & Knowledge Retrieval | Planned |
-| Intelligent Decision Platform | Data Engineering & Applied AI | Planned |
-
----
-
-## ENGINEERING PRINCIPLES
-
-> Understand the problem. Design the architecture. Build reliable systems. Deliver measurable value.
-
-<div align="center">
-
-**FLAVIO ALVES**  
-AI ENGINEER · BRAZIL
+**FLÁVIO ALVES**  
+Engenharia de Dados · Inteligência Artificial · Automação
 
 </div>

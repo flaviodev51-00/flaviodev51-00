@@ -10,9 +10,6 @@ Brazil
 
 </div>
 
-<p align="center">
-  <img src="assets/profile-banner.png" alt="Data Engineering profile banner" width="100%" />
-</p>
 
 ---
 

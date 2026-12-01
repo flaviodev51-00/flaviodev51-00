@@ -4,107 +4,127 @@
 
 ### DATA ENGINEER
 
-**Data Pipelines · Data Modeling · Analytics Engineering · Data Intelligence**
+**Data Architecture · Data Integration · Data Modeling · Reliable Data Platforms**
 
-Brazil · Open to Remote Opportunities
+Brazil
 
 </div>
+
+<p align="center">
+  <img src="assets/profile-banner.png" alt="Data Engineering profile banner" width="100%" />
+</p>
 
 ---
 
 ## PROFESSIONAL PROFILE
 
-Data Engineer with over four years of practical experience in programming and data-related activities, developed in a technology and intelligence environment within the **Brazilian Army**.
+Data Engineer with **4+ years of hands-on experience** across technology, data engineering, and intelligence environments. Experienced in taking technical ownership of data initiatives, defining architectural and modeling approaches, and building, maintaining, and monitoring end-to-end data pipelines.
 
-I served at the **14th Motorized Infantry Battalion (14º BIMtz)** from 2021 to February 2026. At the end of 2021, after passing a selection examination organized by the **Northeast Military Command (CMNE)**, I joined the command's data team.
+My work has involved integrating relational databases and legacy institutional systems, standardizing heterogeneous data sources, and connecting traditional data environments with AWS. I focus on turning fragmented data processes into reliable, traceable, and well-structured data assets that support analytical and operational needs.
 
-My work focused on building and monitoring data pipelines, modeling and structuring information, and providing technical support to the CMNE intelligence analysis team. This experience gave me direct exposure to data processes that require organization, reliability, and information availability for analytical use.
+I bring an end-to-end engineering mindset: understanding requirements, evaluating technical approaches, designing data structures, implementing pipelines, validating results, and monitoring reliability.
 
-I am currently further developing my career in Data Engineering through hands-on projects involving Python, SQL, PostgreSQL, data pipelines, orchestration, and data quality.
+**Core strengths**
+- Data engineering ownership, solution design, and technical problem-solving.
+- Data architecture, relational and dimensional modeling, and Data Vault concepts.
+- ETL/ELT pipeline development, orchestration, monitoring, and optimization.
+- Integration of relational databases, legacy systems, APIs, and cloud environments.
+- Data quality, reconciliation, lineage, source versioning, and integrity controls.
+
+---
+
+## TECHNICAL EXPERTISE
+
+| Domain | Technologies & Practices |
+|---|---|
+| Programming & Querying | Python, SQL |
+| Data Engineering | ETL/ELT, ingestion, transformation, data pipelines, data quality |
+| Architecture | Medallion Architecture, Lakehouse, Data Lake, Data Warehouse |
+| Data Modeling | Relational, dimensional, Data Vault 2.0 concepts |
+| Databases & Storage | PostgreSQL, Parquet, Pandas, PyArrow |
+| Orchestration & APIs | Apache Airflow, FastAPI, REST APIs |
+| Cloud & Infrastructure | AWS, Docker, Docker Compose, Linux |
+| Reliability & Delivery | Pytest, reconciliation, SHA-256, data lineage, Git, GitHub |
 
 ---
 
 ## PROFESSIONAL EXPERIENCE
 
 ### Brazilian Army — 14th Motorized Infantry Battalion (14º BIMtz)
-**Information Technology | Data Engineering — CMNE Data Team**
-
+**Data Engineering | Northeast Military Command (CMNE) Data Team**  
 *2021 – February 2026*
 
-**Transition to the data team:** Late 2021, after successfully passing a selection examination organized by the Northeast Military Command (CMNE).
+Worked in a technology and intelligence environment, taking technical responsibility for data initiatives involving architecture, modeling, system integration, and pipeline development.
 
-**Responsibilities and activities:**
+- Led data initiatives from requirements analysis and technical planning through architectural decisions, implementation, and monitoring.
+- Defined data structures and modeling approaches aligned with operational and analytical requirements.
+- Built, maintained, and monitored ETL/ELT pipelines covering ingestion, transformation, validation, and data delivery.
+- Integrated relational databases, legacy institutional systems, and AWS environments, addressing interoperability, format, and standardization challenges.
+- Consolidated information from multiple sources and implemented data quality, integrity, and reconciliation controls.
+- Investigated complex data workflow issues and worked independently to improve reliability and information availability.
 
-- Building and maintaining data pipelines.
-- Monitoring pipelines and tracking data processing workflows.
-- Data modeling, organization, and structuring.
-- Preparing and making information available for analysis.
-- Providing technical support to the CMNE intelligence analysis team.
-- Supporting the identification and resolution of data process issues.
-- Collaborating with technology and analysis teams to keep information workflows organized and usable.
-
-**Total experience:** More than four years of practical experience in programming and data-related activities within the Brazilian Army.
+**Key engineering challenge:** connecting units that relied on older systems, different database technologies, and inconsistent data structures, while establishing reliable paths for data extraction, standardization, integration, and cloud availability.
 
 ---
 
-## TECHNICAL SKILLS
-
-| Area | Technologies and Practices |
-|---|---|
-| Programming | Python, SQL |
-| Data Engineering | Data Pipelines, ETL/ELT, Data Processing and Transformation |
-| Data Modeling & Storage | Data Modeling, PostgreSQL, Parquet |
-| Orchestration | Apache Airflow |
-| Data Quality | Validation, Reconciliation, Automated Testing |
-| Architecture | Bronze, Silver, and Gold; Data Vault |
-| Infrastructure & Development | Docker, Linux, Git, GitHub |
-| APIs | FastAPI, Data Source Integration |
-
----
-
-## FEATURED PROJECTS
+## FEATURED ENGINEERING PROJECTS
 
 ### 01 · FORTRESS DATA
-**Data Engineering and intelligence platform for public logistics and procurement information.**
+**Data Engineering & Applied Intelligence Platform**
 
-A platform demonstrating data ingestion, transformation, validation, versioning, and analysis through a layered architecture and database integration.
+A modular platform demonstrating reliable ingestion, layered processing, orchestration, database integration, data quality, and initial AI components.
 
-**Key components**
-- Python data pipelines with Bronze, Silver, and Gold layers.
-- Workflow orchestration with Apache Airflow.
-- Data persistence and reconciliation with PostgreSQL.
-- Source versioning and SHA-256 integrity checks.
-- Automated testing and data quality checks.
-- Initial AI agent and tool components.
+- Python pipelines organized into Bronze, Silver, and Gold layers.
+- Apache Airflow orchestration and PostgreSQL persistence.
+- Source versioning with SHA-256 fingerprints.
+- Data validation, reconciliation, migrations, and automated quality gates.
+- **91 automated tests passed** in the latest documented local validation.
+- Complete local Airflow DAG execution and PostgreSQL reconciliation validated.
 
-[View FORTRESS DATA repository](https://github.com/flaviodev51-00/fortress-data)
+[Explore FORTRESS DATA →](https://github.com/flaviodev51-00/fortress-data)
 
 ### 02 · PE PUBLIC INTELLIGENCE
-**Public finance and public health data platform for Pernambuco, Brazil.**
+**Public Finance & Public Health Data Platform**
 
-A Data Engineering project focused on integrating, validating, processing, and making municipal public data available for analysis.
+A data platform designed to integrate and structure public finance and public health information for the state of Pernambuco, Brazil.
 
-**Key components**
-- Public data ingestion, including SICONFI and CONDEPE/FIDEM sources.
-- Data processing and analytical storage using Parquet.
+- Python ingestion pipelines for SICONFI and CONDEPE/FIDEM sources.
+- Parquet-based processing and PostgreSQL persistence.
 - Data modeling based on Data Vault concepts.
-- PostgreSQL for data persistence.
-- Analytical REST API developed with FastAPI.
-- Data validation, lineage, and processing audits.
+- Data validation, lineage, integrity checks, and audit controls.
+- FastAPI REST endpoints for analytical queries.
+- **65 tests passed** in a previously documented local run; this result has not been independently rerun for this profile.
 
-[View PE PUBLIC INTELLIGENCE repository](https://github.com/flaviodev51-00/pe-public-intelligence)
+[Explore PE PUBLIC INTELLIGENCE →](https://github.com/flaviodev51-00/pe-public-intelligence)
+
+---
+
+## ENGINEERING APPROACH
+
+I believe reliable data platforms are built through clear architecture, deliberate modeling, observable pipelines, and strong data quality practices.
+
+My approach emphasizes:
+- Designing for maintainability, traceability, and operational reliability.
+- Choosing data models and processing patterns based on business requirements.
+- Treating data validation and reconciliation as core pipeline responsibilities.
+- Building modular solutions that can evolve as sources and requirements change.
+- Documenting technical decisions and making systems easier to operate.
 
 ---
 
-## PROFESSIONAL FOCUS
+## CURRENT DEVELOPMENT
 
-Data Engineering · Data Pipeline Development · Data Modeling · Analytical Data Platforms · Data Quality and Governance.
+Currently deepening my knowledge of **AI Engineering**, with an interest in connecting robust data platforms to intelligent applications, automation, retrieval systems, and AI-powered workflows.
 
 ---
+
+## CONNECT
+
+- **LinkedIn:** [linkedin.com/in/flavio-alves-210b08414](https://www.linkedin.com/in/flavio-alves-210b08414)
+- **GitHub:** [github.com/flaviodev51-00](https://github.com/flaviodev51-00)
 
 <div align="center">
 
-**FLAVIO ALVES**  
-DATA ENGINEERING
+*Data Engineering · Architecture · Integration · Applied Intelligence*
 
 </div>

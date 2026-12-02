@@ -2,31 +2,31 @@
 
 # FLAVIO ALVES
 
-### DATA ENGINEER
+### DATA ENGINEER | DATA ANALYST
 
-**Data Architecture · Data Integration · Data Modeling · Reliable Data Platforms**
+**Data Architecture · Advanced SQL · Python · AWS · Power BI · Business Intelligence**
 
-Brazil
+Brazil · Open to Remote Opportunities
 
 </div>
-
 
 ---
 
 ## PROFESSIONAL PROFILE
 
-Data Engineer with **4+ years of hands-on experience** across technology, data engineering, and intelligence environments. Experienced in taking technical ownership of data initiatives, defining architectural and modeling approaches, and building, maintaining, and monitoring end-to-end data pipelines.
+Data professional with **4+ years of hands-on experience** across technology, data engineering, and intelligence environments. My background combines data engineering, analytical problem-solving, and technical ownership of initiatives — from understanding requirements and structuring data to delivering reliable information for operational and business decisions.
 
-My work has involved integrating relational databases and legacy institutional systems, standardizing heterogeneous data sources, and connecting traditional data environments with AWS. I focus on turning fragmented data processes into reliable, traceable, and well-structured data assets that support analytical and operational needs.
+I have worked with relational databases, legacy institutional systems, heterogeneous data sources, and AWS environments. My engineering approach focuses on building trustworthy data foundations through sound architecture, data modeling, ETL/ELT processes, validation, reconciliation, and monitoring.
 
-I bring an end-to-end engineering mindset: understanding requirements, evaluating technical approaches, designing data structures, implementing pipelines, validating results, and monitoring reliability.
+Alongside engineering, I work with the analytical side of data: exploring datasets, identifying patterns and inconsistencies, structuring indicators (KPIs), supporting business intelligence, and translating technical findings into information that stakeholders can use. I am focused on connecting data reliability with measurable operational and business value.
 
 **Core strengths**
-- Data engineering ownership, solution design, and technical problem-solving.
-- Data architecture, relational and dimensional modeling, and Data Vault concepts.
-- ETL/ELT pipeline development, orchestration, monitoring, and optimization.
-- Integration of relational databases, legacy systems, APIs, and cloud environments.
-- Data quality, reconciliation, lineage, source versioning, and integrity controls.
+- Data engineering, architecture, integration, and technical problem-solving.
+- Advanced SQL, Python, relational modeling, and analytical data structures.
+- Exploratory data analysis, KPI analysis, applied statistics, and business intelligence.
+- ETL/ELT pipelines, orchestration, data validation, reconciliation, and monitoring.
+- Power BI, analytical reporting, data visualization, and communicating insights.
+- Technical ownership, requirements analysis, stakeholder alignment, and documentation.
 
 ---
 
@@ -35,6 +35,7 @@ I bring an end-to-end engineering mindset: understanding requirements, evaluatin
 | Domain | Technologies & Practices |
 |---|---|
 | Programming & Querying | Python, SQL |
+| Data Analytics & BI | Power BI, exploratory data analysis, KPI analysis, applied statistics, data visualization |
 | Data Engineering | ETL/ELT, ingestion, transformation, data pipelines, data quality |
 | Architecture | Medallion Architecture, Lakehouse, Data Lake, Data Warehouse |
 | Data Modeling | Relational, dimensional, Data Vault 2.0 concepts |
@@ -42,29 +43,33 @@ I bring an end-to-end engineering mindset: understanding requirements, evaluatin
 | Orchestration & APIs | Apache Airflow, FastAPI, REST APIs |
 | Cloud & Infrastructure | AWS, Docker, Docker Compose, Linux |
 | Reliability & Delivery | Pytest, reconciliation, SHA-256, data lineage, Git, GitHub |
+| Business & Collaboration | KPI definition and analysis, requirements gathering, stakeholder communication, technical documentation |
 
 ---
 
 ## PROFESSIONAL EXPERIENCE
 
 ### Brazilian Army — 14th Motorized Infantry Battalion (14º BIMtz)
-**Data Engineering | Northeast Military Command (CMNE) Data Team**  
+**Data Engineering, Data Analysis & Intelligence | Northeast Military Command (CMNE) Data Team**  
 *2021 – February 2026*
 
-Worked in a technology and intelligence environment, taking technical responsibility for data initiatives involving architecture, modeling, system integration, and pipeline development.
+Worked in a technology and intelligence environment, taking technical responsibility for data initiatives involving architecture, modeling, system integration, analytical support, and pipeline development.
 
 - Led data initiatives from requirements analysis and technical planning through architectural decisions, implementation, and monitoring.
-- Defined data structures and modeling approaches aligned with operational and analytical requirements.
+- Designed data structures, relational models, and analytical datasets to support operational requirements, reporting, and decision-making.
 - Built, maintained, and monitored ETL/ELT pipelines covering ingestion, transformation, validation, and data delivery.
 - Integrated relational databases, legacy institutional systems, and AWS environments, addressing interoperability, format, and standardization challenges.
-- Consolidated information from multiple sources and implemented data quality, integrity, and reconciliation controls.
-- Investigated complex data workflow issues and worked independently to improve reliability and information availability.
+- Analyzed data from multiple sources, investigating inconsistencies, identifying patterns, and supporting the interpretation of operational information.
+- Supported the organization and analysis of operational indicators (KPIs), turning data into structured information for monitoring and management.
+- Applied data standardization, validation, reconciliation, and integrity controls to improve the reliability of analytical outputs.
+- Communicated technical findings, data limitations, and recommendations to support stakeholders and operational decisions.
+- Investigated complex technical and analytical issues independently, identifying root causes and improving the reliability of data workflows.
 
-**Key engineering challenge:** connecting units that relied on older systems, different database technologies, and inconsistent data structures, while establishing reliable paths for data extraction, standardization, integration, and cloud availability.
+**Key challenge:** connecting units that relied on older systems, different database technologies, and inconsistent data structures, while establishing reliable processes for data extraction, standardization, integration, analysis, and availability.
 
 ---
 
-## FEATURED ENGINEERING PROJECTS
+## FEATURED PROJECTS
 
 ### 01 · FORTRESS DATA
 **Data Engineering & Applied Intelligence Platform**
@@ -76,7 +81,7 @@ A modular platform demonstrating reliable ingestion, layered processing, orchest
 - Source versioning with SHA-256 fingerprints.
 - Data validation, reconciliation, migrations, and automated quality gates.
 - **91 automated tests passed** in the latest documented local validation.
-- Complete local Airflow DAG execution and PostgreSQL reconciliation validated.
+- Local Airflow DAG execution and PostgreSQL reconciliation validated.
 
 [Explore FORTRESS DATA →](https://github.com/flaviodev51-00/fortress-data)
 
@@ -85,7 +90,7 @@ A modular platform demonstrating reliable ingestion, layered processing, orchest
 
 A data platform designed to integrate and structure public finance and public health information for the state of Pernambuco, Brazil.
 
-- Python ingestion pipelines for SICONFI and CONDEPE/FIDEM sources.
+- Python ingestion for SICONFI and CONDEPE/FIDEM sources.
 - Parquet-based processing and PostgreSQL persistence.
 - Data modeling based on Data Vault concepts.
 - Data validation, lineage, integrity checks, and audit controls.
@@ -96,22 +101,31 @@ A data platform designed to integrate and structure public finance and public he
 
 ---
 
-## ENGINEERING APPROACH
+## HOW I WORK
 
-I believe reliable data platforms are built through clear architecture, deliberate modeling, observable pipelines, and strong data quality practices.
+I believe effective data work starts with understanding the decision or operational problem that needs to be solved. The right solution may involve engineering reliable data foundations, analyzing information, defining meaningful indicators, or communicating findings clearly.
 
 My approach emphasizes:
-- Designing for maintainability, traceability, and operational reliability.
-- Choosing data models and processing patterns based on business requirements.
-- Treating data validation and reconciliation as core pipeline responsibilities.
-- Building modular solutions that can evolve as sources and requirements change.
-- Documenting technical decisions and making systems easier to operate.
+- Understanding business and operational requirements before choosing a technical solution.
+- Building maintainable data structures and reliable, traceable workflows.
+- Treating data quality, validation, and reconciliation as essential practices.
+- Using analysis and KPIs to turn data into actionable information.
+- Communicating assumptions, limitations, and findings clearly to stakeholders.
+- Documenting technical decisions and continuously improving solutions.
 
 ---
 
 ## CURRENT DEVELOPMENT
 
-Currently deepening my knowledge of **AI Engineering**, with an interest in connecting robust data platforms to intelligent applications, automation, retrieval systems, and AI-powered workflows.
+Currently deepening my knowledge of **AI Engineering** and cloud data services, with an interest in connecting reliable data platforms, analytics, automation, and AI-powered applications.
+
+---
+
+## CAREER INTERESTS
+
+**Data Engineer · Data Analyst · Senior Data Analyst · Data Architecture · Business Intelligence**
+
+Interested in remote opportunities in Brazil and internationally, where I can contribute to data platforms, analytical solutions, and data-informed decision-making.
 
 ---
 
@@ -122,6 +136,6 @@ Currently deepening my knowledge of **AI Engineering**, with an interest in conn
 
 <div align="center">
 
-*Data Engineering · Architecture · Integration · Applied Intelligence*
+*Data Engineering · Data Analytics · Architecture · Business Intelligence*
 
 </div>
